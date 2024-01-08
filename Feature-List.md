@@ -50,6 +50,18 @@ Below, you'll find detailed descriptions of each core feature implemented in Ama
 - **Estimated Time**: 1 day
 - **Key Points**: Search results should be relevant and quickly accessible.
 
+## 7. Production README
+- **Description**: Create a comprehensive and informative README file for the project repository.
+- **Tasks**:
+  - Write a detailed README that includes the following:
+    - Introduction and purpose of the app.
+    - Technologies used in the project.
+    - Features and functionalities with brief descriptions.
+    - Installation and setup instructions.
+    - Screenshots or video demos of the app.
+  - Ensure the README is well-formatted, clear, and professional.
+- **Estimated Time**: 0.5 days
+
 ## Bonus Features
 
 ### Categories
