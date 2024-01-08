@@ -8,7 +8,7 @@ Below, you'll find detailed descriptions of each core feature implemented in Ama
 - **Description**: Deploy the application to a web hosting service.
 - **Tasks**:
   - Deploy the initial version of the application. (Heroku)
-- **Estimated Time**: 1 day
+- **Estimated Time**: 0.5 days
 - **Key Points**: Ensure the app is accessible online with stable URLs.
 
 ## 2. New Account Creation, Login, and Guest/Demo Login
@@ -23,7 +23,7 @@ Below, you'll find detailed descriptions of each core feature implemented in Ama
 - **Tasks**:
   - Set up a product model and seed the database with sample products.
   - Build frontend components to display product listings.
-- **Estimated Time**: 2 days
+- **Estimated Time**: 3 days
 - **Key Points**: Include essential details like name, price, and image. Ensure smooth navigation and adequate styling.
 
 ## 4. Feature 2: Shopping Cart (CRUD)
@@ -31,7 +31,7 @@ Below, you'll find detailed descriptions of each core feature implemented in Ama
 - **Tasks**:
   - Implement cart functionality in the backend.
   - Develop a dynamic cart interface on the frontend.
-- **Estimated Time**: 2 days
+- **Estimated Time**: 3 days
 - **Key Points**: Ensure real-time updates and an intuitive UI for cart management.
 
 ## 5. Feature 3: Reviews/Ratings (CRUD)
@@ -39,7 +39,7 @@ Below, you'll find detailed descriptions of each core feature implemented in Ama
 - **Tasks**:
   - Create models for reviews and ratings, and link them to products.
   - Implement UI for displaying and submitting reviews and ratings.
-- **Estimated Time**: 2 days
+- **Estimated Time**: 3 days
 - **Key Points**: Include user validation, and handle the display of reviews effectively.
 
 ## 6. Feature 4: Search
@@ -47,7 +47,7 @@ Below, you'll find detailed descriptions of each core feature implemented in Ama
 - **Tasks**:
   - Develop search functionality in the backend.
   - Create a search bar and results display on the frontend.
-- **Estimated Time**: 1 day
+- **Estimated Time**: 2 day
 - **Key Points**: Search results should be relevant and quickly accessible.
 
 ## 7. Production README
@@ -74,7 +74,7 @@ Below, you'll find detailed descriptions of each core feature implemented in Ama
 - **Tasks**: Develop functionality for users to create, view, update, and delete custom product lists.
 - **Estimated Time**: 2 days
 
-## Total Estimated Time: 13 days
+## Total Estimated Time: 14 days + 3 Bonus
 
 ### Notes
 - Prioritize Core Features: Focus on the main features first (Product Listings, Shopping Cart, Reviews/Ratings, Search). If time permits, move on to the bonus features.
