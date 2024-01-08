@@ -1,4 +1,8 @@
-# AmaSphere MVP Checklist
+# AmaSphere Feature List
+
+AmaSphere is an innovative e-commerce platform designed to provide a seamless and intuitive online shopping experience, akin to Amazon. This application brings together a wide range of products, convenient shopping features, and user-friendly navigation, creating a comprehensive marketplace for users worldwide. In this section, we outline the key features that make AmaSphere a standout choice for online shopping enthusiasts.
+
+Below, you'll find detailed descriptions of each core feature implemented in AmaSphere, focusing commitment towards both user experience and functionality.
 
 ## 1. Hosting
 - **Description**: Deploy the application to a web hosting service.
