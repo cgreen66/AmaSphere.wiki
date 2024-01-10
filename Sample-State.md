@@ -7,7 +7,6 @@
         firstName: 'Chris',
         lastName: 'Green',
         email: 'chris@green.com',
-        // additional user fields
       },
       // ... other users
     },
@@ -18,7 +17,9 @@
         description: 'Description here',
         price: 199.99,
         category: 'Fitness',
-        // additional product fields
+        Brand: 'Runrun',
+        dimensions: '4ft x 4ft',
+        weight: '25 lbs',
       },
       // ... other products
     },
@@ -28,8 +29,8 @@
         productId: 2011,
         userId: 1,
         rating: 5,
+        title: 'Great',
         comment: 'Fantastic product!',
-        // additional review fields
       },
       // ... other reviews
     },
@@ -47,9 +48,8 @@
         productId: 2011,
         userId: 1,
         quantity: 2,
-        // additional cart item fields
       },
-      // ... other items that are currently in the car
+      // ... other items that are currently in the cart
     }
   },
   session: {
