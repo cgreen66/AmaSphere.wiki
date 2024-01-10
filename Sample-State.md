@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     users: {
@@ -67,3 +68,4 @@
     // other error arrays to be added
   }
 }
+```
