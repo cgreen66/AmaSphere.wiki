@@ -2,7 +2,6 @@
 
 ### HTML
 - `GET /` - `StaticPagesController#frontendIndex`
-  - Serves the entry point to the React frontend.
 
 ### API Endpoints
 
